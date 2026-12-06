@@ -1,3 +1,0 @@
-destroindo(objParticulaTiros);
-
-other.perdeVida();

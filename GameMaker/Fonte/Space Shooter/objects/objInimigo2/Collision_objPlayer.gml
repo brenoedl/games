@@ -1,3 +1,0 @@
-morrendo();
-
-other.perdeVida();
