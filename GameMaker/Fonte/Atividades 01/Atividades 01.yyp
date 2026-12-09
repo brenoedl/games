@@ -37,6 +37,10 @@
   "resources":[
     {"id":{"name":"objAtividade00","path":"objects/objAtividade00/objAtividade00.yy",},},
     {"id":{"name":"objAtividade01","path":"objects/objAtividade01/objAtividade01.yy",},},
+    {"id":{"name":"objAtividade02","path":"objects/objAtividade02/objAtividade02.yy",},},
+    {"id":{"name":"objAtividade03","path":"objects/objAtividade03/objAtividade03.yy",},},
+    {"id":{"name":"objAtividade04","path":"objects/objAtividade04/objAtividade04.yy",},},
+    {"id":{"name":"objAtividade05","path":"objects/objAtividade05/objAtividade05.yy",},},
     {"id":{"name":"rm1","path":"rooms/rm1/rm1.yy",},},
     {"id":{"name":"sprQuadradro","path":"sprites/sprQuadradro/sprQuadradro.yy",},},
   ],
