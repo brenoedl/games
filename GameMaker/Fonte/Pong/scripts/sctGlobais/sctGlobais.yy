@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sctGlobais",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sctGlobais",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Shaders.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

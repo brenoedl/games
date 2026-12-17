@@ -40,6 +40,7 @@
     {"id":{"name":"objRaquete1","path":"objects/objRaquete1/objRaquete1.yy",},},
     {"id":{"name":"objRaquete2","path":"objects/objRaquete2/objRaquete2.yy",},},
     {"id":{"name":"rmPartida","path":"rooms/rmPartida/rmPartida.yy",},},
+    {"id":{"name":"sctGlobais","path":"scripts/sctGlobais/sctGlobais.yy",},},
     {"id":{"name":"sndBoing","path":"sounds/sndBoing/sndBoing.yy",},},
     {"id":{"name":"sprBola","path":"sprites/sprBola/sprBola.yy",},},
     {"id":{"name":"sprBolinhaOlho","path":"sprites/sprBolinhaOlho/sprBolinhaOlho.yy",},},
