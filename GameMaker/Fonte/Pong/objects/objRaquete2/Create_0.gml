@@ -1,3 +1,3 @@
 //inicia variaveis
 velocidadePlayer = 2;
-velocidadeIA = 1.5;
+velocidadeIA = 1.2;
