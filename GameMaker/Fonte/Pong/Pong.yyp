@@ -37,6 +37,7 @@
   "resources":[
     {"id":{"name":"objBola","path":"objects/objBola/objBola.yy",},},
     {"id":{"name":"objBotaoJoggar","path":"objects/objBotaoJoggar/objBotaoJoggar.yy",},},
+    {"id":{"name":"objBotaoModoJogo","path":"objects/objBotaoModoJogo/objBotaoModoJogo.yy",},},
     {"id":{"name":"objGol","path":"objects/objGol/objGol.yy",},},
     {"id":{"name":"objParede","path":"objects/objParede/objParede.yy",},},
     {"id":{"name":"objPonttos","path":"objects/objPonttos/objPonttos.yy",},},

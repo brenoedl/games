@@ -11,6 +11,7 @@
     {"name":"inst_2D4C0D90_1","path":"rooms/rmInicial/rmInicial.yy",},
     {"name":"inst_4CCFED88_1","path":"rooms/rmInicial/rmInicial.yy",},
     {"name":"inst_E933A09","path":"rooms/rmInicial/rmInicial.yy",},
+    {"name":"inst_59C9215A","path":"rooms/rmInicial/rmInicial.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -20,6 +21,7 @@
         {"$GMRInstance":"v4","%Name":"inst_2D4C0D90_1","colour":4283170916,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2D4C0D90_1","objectId":{"name":"objParede","path":"objects/objParede/objParede.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":10.0,"scaleY":1.0,"x":0.0,"y":-64.0,},
         {"$GMRInstance":"v4","%Name":"inst_4CCFED88_1","colour":4283170916,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4CCFED88_1","objectId":{"name":"objParede","path":"objects/objParede/objParede.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":10.0,"scaleY":1.0,"x":0.0,"y":360.0,},
         {"$GMRInstance":"v4","%Name":"inst_E933A09","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_E933A09","objectId":{"name":"objBotaoJoggar","path":"objects/objBotaoJoggar/objBotaoJoggar.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_59C9215A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_59C9215A","objectId":{"name":"objBotaoModoJogo","path":"objects/objBotaoModoJogo/objBotaoModoJogo.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":280.0,},
       ],"layers":[],"name":"inInicial","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"asRosto","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_16DD1C79_1","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_16DD1C79_1","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"sprRosto","path":"sprites/sprRosto/sprRosto.yy",},"x":320.0,"y":112.0,},
